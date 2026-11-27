@@ -6,334 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UnsiNoticias</title>
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #fffdf9;
-
-            color: #18241F;
-            line-height: 1.6;
-        }
-
-        h1,
-        h2,
-        h3 {
-            font-family: Georgia, 'Times New Roman', serif;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .contenedor {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        .barra-superior {
-            background-color: #294b3e;
-            color: #fff;
-            font-size: 0.9rem;
-        }
-
-        .barra-superior .contenedor {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .barra-superior p {
-            margin: 8px 0;
-        }
-
-        .barra-superior a {
-            margin-left: 16px;
-        }
-
-        .cabecera {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 20px;
-            padding-top: 20px;
-            padding-bottom: 20px;
-        }
-
-        .nombreSitio {
-            margin: 0;
-            font-family: Georgia, 'Times New Roman', serif;
-            font-size: 1.8rem;
-        }
-
-        .subTitulo {
-            margin: 0;
-            font-size: 0.8rem;
-            letter-spacing: 0.1em;
-            color: #66726d;
-        }
-
-        .cabecera input {
-            width: 300px;
-            max-width: 100%;
-            padding: 12px 20px;
-            border: 1px solid #e6e1d8;
-            border-radius: 30px;
-            font-size: 1rem;
-        }
-
-        .partenav {
-            background: #fff;
-            border-top: 1px solid #66726d;
-            border-bottom: 1px solid #f8e9ec;
-        }
-
-        .partenav ul {
-            list-style: none;
-            margin: 0;
-            padding: 10px 0;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .partenav a {
-            display: block;
-            padding: 10px 18px;
-            border-radius: 30px;
-            font-weight: bold;
-            color: #3c4a42;
-        }
-
-        .partenav a:hover {
-            color: #8B1D3B;
-        }
-
-        .portada {
-            display: flex;
-            background: #581324;
-            color: #fff;
-            border-radius: 24px;
-            overflow: hidden;
-            margin-top: 30px;
-        }
-
-        .portadatexto {
-            flex: 1;
-            padding: 50px 40px;
-        }
-
-        .cabecerapor {
-            margin: 0 0 10px;
-            font-size: 0.85rem;
-            font-weight: bold;
-            letter-spacing: 0.15em;
-            color: #f8e9ec;
-        }
-
-        .portada h1 {
-            margin: 0 0 20px;
-            font-size: 2rem;
-            line-height: 1.1;
-        }
-
-        .portadatexto p {
-            font-size: 0.7rem;
-        }
-
-        #txtinformativoP {
-            font-size: 1rem;
-
-        }
-
-        #botonNoti {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 14px 28px;
-            background: #fff;
-            color: #861f35;
-            font-weight: bold;
-            border-radius: 12px;
-        }
-
-        figure {
-            flex: 1;
-            margin: 0;
-            min-height: 320px;
-        }
-
-        img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        #aviso {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 20px;
-            background: #F7E8EC;
-            border: 1px solid #EBCFD6;
-            padding: 10px 10px;
-            margin-top: 10px;
-        }
-
-        #aviso p {
-            margin: 0;
-        }
-
-        #avisotitulo {
-            background: #581324;
-            color: #fff;
-            padding: 6px 16px;
-            border-radius: 30px;
-            font-size: 0.8rem;
-            letter-spacing: 0.08em;
-        }
-
-        #avisostxt {
-            color: #861f35;
-            flex: 1;
-            font-weight: bold;
-        }
-
-        #consulavisos {
-            font-weight: bold;
-            color: #861f35;
-        }
-
-        #noticias {
-            margin-top: 50px;
-            margin-bottom: 60px;
-        }
-
-        #encabezadoNoti {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 24px;
-        }
-
-        #encabezadoNoti h2 {
-            margin: 0;
-            font-size: 2.2rem;
-        }
-
-        #encabezadoNoti a {
-            font-weight: bold;
-            color: #861f35;
-        }
-
-        #noticiaslis {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 24px;
-        }
-
-        #noticias article {
-            flex: 1 1 260px;
-            background: #fff;
-            border: 1px solid #f8e9ec;
-            border-radius: 20px;
-            overflow: hidden;
-            padding-bottom: 24px;
-            min-width: 0;
-        }
-
-        #noticias article img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            display: block;
-        }
-
-        #noticias article p {
-            margin: 0 24px 12px;
-            color: #5D6B63;
-        }
-
-        #noticias article p:first-of-type {
-            display: inline-block;
-            margin: 20px 24px 12px;
-            background: #f8e9ec;
-            color: #8b1d3b;
-            font-size: 0.75rem;
-            font-weight: bold;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 5px 12px;
-            border-radius: 30px;
-        }
-
-        #noticias article h3 {
-            margin: 0 24px 10px;
-            font-size: 1.4rem;
-            line-height: 1.25;
-        }
-
-        #noticias article a {
-            margin: 0 24px;
-            font-weight: bold;
-            color: #8B1D3B;
-        }
-        footer{
-            background: #172A22;
-            color: #fff;
-            padding: 50px 0;
-        }
-        #pieColumna{
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 40px;
-        }
-        #pieUnsis{
-            flex: 2 1 240px;
-        }
-        #pieUnsis p{
-            margin: 0;
-            color: #AAB9B2;
-
-        }
-
-        #pieUnsis strong{
-            font-family: Georgia, 'Times New Roman', serif;
-            font-size: 1.6rem;
-            color: #fff;
-        }
-        #pieExplora, #pieInfo, #pieContacto{
-            flex: 1 1 160px;
-        }
-        footer ul{
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
-        
-        footer a, footer address{
-            color: #AAB9B2;
-            font-style: normal;
-        }
-        
-        @media (max-width: 700px){
-            .portada{
-                flex-direction: column;
-            }
-            .cabecera{
-                flex-direction: column;
-                align-items: flex-start;
-            }
-        }
-        
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -387,7 +60,7 @@
             </div>
 
             <figure>
-                <img src="Unsis.jpg" alt="Fachada de la UNSIS">
+                <img src="images/Unsis.jpg" alt="Fachada de la UNSIS">
             </figure>
         </section>
 
@@ -407,7 +80,7 @@
 
             <div id="noticiaslis">
                 <article>
-                    <img src="noticia1.png" alt="">
+                    <img src="images/noticia1.png" alt="Noticia 1">
                     <p>Tipo de noticia</p>
                     <h3>De que trata la noticia</h3>
                     <p>Texto donde describe la noticia</p>
@@ -415,7 +88,7 @@
                 </article>
 
                 <article>
-                    <img src="noticia2.png" alt="">
+                    <img src="images/noticia2.png" alt="Noticia 2">
                     <p>Tipo de noticia</p>
                     <h3>De que trata la noticia</h3>
                     <p>Texto donde describe la noticia</p>
@@ -423,7 +96,7 @@
                 </article>
 
                 <article>
-                    <img src="noticia3.png" alt="">
+                    <img src="images/noticia3.png" alt="Noticia 3">
                     <p>Tipo de noticia</p>
                     <h3>De que trata la noticia</h3>
                     <p>Texto donde describe la noticia</p>
