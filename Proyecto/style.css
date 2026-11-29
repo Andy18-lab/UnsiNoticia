@@ -10,7 +10,19 @@ body {
     color: #18241F;
     line-height: 1.6;
 }
+.marca-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
 
+.logo-escuela {
+    width: auto;
+    max-width: none;
+    height: 62px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
 h1,
 h2,
 h3 {
@@ -337,17 +349,35 @@ footer address {
 
 /*AVISO*/
 .portadAviso {
-    display: flex;
     background: #294b3e;
     color: #fff;
-    overflow: hidden;
+    padding: 60px 20px;
     margin-top: 30px;
+    border-radius: 0;
 }
-.portadAviso {
-   flex: 1;
-    padding: 60px 40px;
-}
-.portadatexto{
+
+.portadatexto1 {
     max-width: 1100px;
-    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.portadAviso h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.1;
+    color: #fff;
+}
+
+#txtinformativoP {
+    margin: 0;
+    font-size: 1.15rem;
+    color: #e6efe9;
+    max-width: 650px;
+}
+
+@media (max-width: 700px) {
+    .portadAviso {
+        padding: 40px 20px;
+        border-radius: 0;
+    }
 }
