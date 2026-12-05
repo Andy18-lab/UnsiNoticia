@@ -755,6 +755,124 @@ footer address {
     background: #581324;
 }
 
+/* GESTION */
+#formGestion {
+    max-width: 760px;
+    margin: 50px auto 60px;
+    background: #f5f2eb;
+    border-radius: 24px;
+    padding: 32px;
+}
+
+#formGestion .cabecerapor {
+    color: #861f35;
+    margin-bottom: 4px;
+}
+
+#formGestion h2 {
+    margin: 0 0 20px;
+    font-size: 2rem;
+}
+
+#formGestion fieldset {
+    border: 1px solid #e6e1d8;
+    border-radius: 16px;
+    margin: 0 0 20px;
+    padding: 8px 20px 20px;
+}
+
+#formGestion legend {
+    padding: 0 8px;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: bold;
+    color: #294b3e;
+}
+
+#formGestion label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+#formGestion input[type="text"],
+#formGestion input[type="date"],
+#formGestion input[type="file"],
+#formGestion select,
+#formGestion textarea {
+    width: 100%;
+    padding: 12px 16px;
+    background: #fff;
+    border: 1px solid #e6e1d8;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+#formGestion textarea {
+    resize: vertical;
+}
+
+#formGestion input:focus,
+#formGestion select:focus,
+#formGestion textarea:focus {
+    outline: none;
+    border-color: #861f35;
+}
+
+#formGestion .opciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+#formGestion .opciones label,
+#formGestion label.casilla {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    font-size: 1rem;
+}
+
+#formGestion input[type="radio"],
+#formGestion input[type="checkbox"] {
+    width: auto;
+    accent-color: #861f35;
+}
+
+#formGestion .botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+#formGestion button {
+    padding: 14px 28px;
+    background: #861f35;
+    color: #fff;
+    border: 1px solid #861f35;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formGestion button:hover {
+    background: #581324;
+}
+
+#formGestion button.secundario {
+    background: #fff;
+    color: #861f35;
+}
+
+#formGestion button.secundario:hover {
+    background: #f8e9ec;
+}
+
+
 /* Responsive para móvil/tablet */
 @media (max-width: 800px) {
     .agenda-contenedor {
