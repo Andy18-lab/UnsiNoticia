@@ -336,16 +336,6 @@ footer address {
     font-style: normal;
 }
 
-@media (max-width: 700px) {
-    .portada {
-        flex-direction: column;
-    }
-
-    .cabecera {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
 
 /*AVISO*/
 .portadAviso {
@@ -375,12 +365,7 @@ footer address {
     max-width: 650px;
 }
 
-@media (max-width: 700px) {
-    .portadAviso {
-        padding: 40px 20px;
-        border-radius: 0;
-    }
-}
+
 /*CALENDARIO AVISOS*/
 .agenda-contenedor {
     display: flex;
@@ -558,12 +543,7 @@ footer address {
     color: #666;
 }
 
-/* Responsive para móvil/tablet */
-@media (max-width: 800px) {
-    .agenda-contenedor {
-        flex-direction: column;
-    }
-}
+
 .dia.vacacion {
     background-color: #fbf7c8;
     color: #4a4500;
@@ -605,4 +585,92 @@ footer address {
 
 .enlace-calendario:hover {
     text-decoration: underline;
+}
+/*NOTICIAS*/
+#notis {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#notis button {
+    font: inherit;
+    font-size: 0.9rem;
+    padding: 10px 20px;
+    background: #fff;
+    color: #5d6b63;
+    border: 1px solid #e6e1d8;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+#notis button:hover {
+    border-color: #8b1d3b;
+    color: #8b1d3b;
+}
+
+#notis button[aria-pressed="true"] {
+    background: #8b1d3b;
+    border-color: #8b1d3b;
+    color: #fff;
+}
+
+#paginacion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+#paginacion p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #5d6b63;
+}
+
+#paginacion button,
+#paginacion a {
+    font: inherit;
+    padding: 10px 22px;
+    background: #fff;
+    color: #3c4a42;
+    border: 1px solid #e6e1d8;
+    border-radius: 12px;
+}
+
+#paginacion a:hover {
+    border-color: #8b1d3b;
+    color: #8b1d3b;
+}
+
+#paginacion button:disabled {
+    color: #b5bcb8;
+    background: #fffdf9;
+    cursor: not-allowed;
+}
+
+/* Responsive para móvil/tablet */
+@media (max-width: 800px) {
+    .agenda-contenedor {
+        flex-direction: column;
+    }
+     .portadAviso {
+        padding: 40px 20px;
+        border-radius: 0;
+    }
+     .portada {
+        flex-direction: column;
+    }
+
+    .cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 700px) {
+   
 }

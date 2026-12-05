@@ -1,11 +1,14 @@
+<!--Hecha por: Jorge Antonio Hernández Hernadnez-->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Noticias</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <header>
         <div class="barra-superior">
@@ -35,8 +38,8 @@
         <div class="partenav">
             <nav class="contenedor" aria-label="Principal">
                 <ul>
-                    <li><a href="index.html" aria-current="page">Inicio</a></li>
-                    <li><a href="Noticias.html">Noticias</a></li>
+                    <li><a href="index.html" >Inicio</a></li>
+                    <li><a href="Noticias.html" aria-current="page">Noticias</a></li>
                     <li><a href="AvisosAndrea.html">Avisos</a></li>
                     <li><a href="ConvocatoriaAndrea.html">Convocatorias</a></li>
                     <li><a href="Universidad.html">Universidad</a></li>
@@ -44,5 +47,97 @@
             </nav>
         </div>
     </header>
+
+    <section class="portadAviso"> <!--heronoticas-->
+        <div class="portadatexto1">
+            <p class="cabecerapor">Noticas importantes</p> <!--heroetiqueta-->
+            <h1>Noticias</h1>
+            <p id="txtinformativoP">Conoce todas las noticias de la universidad.</p>
+        </div>
+    </section>
+
+    <main>
+
+        <div class="contenedor" id="noticias">
+            <div id="notis">
+                <button type="button" aria-pressed="true">Todas</button>
+                <button type="button" aria-pressed="false">Academicas</button>
+                <button type="button" aria-pressed="false">Deportivas</button>
+                <button type="button" aria-pressed="false">Eventos</button>
+                <button type="button" aria-pressed="false">Investigacion</button>
+            </div>
+
+            <div id="noticiaslis">
+                <article>
+                    <img src="images/noticia1.png" alt="Noticia 1">
+                    <p>Academica</p>
+                    <h2>De que trata la noticia</h2>
+                    <p>Texto donde describe la noticia</p>
+                    <a href="#">Saber mas de la noticia</a>
+                </article>
+
+                <article>
+                    <img src="images/noticia2.png" alt="Noticia 2">
+                    <p>Investigación</p>
+                    <h2>De que trata la noticia</h2>
+                    <p>Texto donde describe la noticia</p>
+                    <a href="#">Saber mas de la noticia</a>
+                </article>
+
+                <article>
+                    <img src="images/noticia3.png" alt="Noticia 3">
+                    <p>Deportiva</p>
+                    <h2>De que trata la noticia</h2>
+                    <p>Texto donde describe la noticia</p>
+                    <a href="#">Saber mas de la noticia</a>
+                </article>
+            </div>
+
+            <nav id="paginacion" aria-label="Paginación">
+                <button type="button" disabled>Anterior</button>
+                <p>Paguina 1 de 2</p>
+                <a href="#">Siguiente</a>
+            </nav>
+        </div>
+
+    </main>
+
+
+    <footer>
+        <div class="contenedor" id="pieColumna">
+            <div id="pieUnsis">
+                <p><strong>UnsiNoticias</strong></p>
+                <p>Universidad de la Sierra Sur</p>
+            </div>
+
+            <nav id="pieExplora" aria-label="Explora">
+                <h2>Explorar</h2>
+                <ul>
+                    <li><a href="Noticias.html">Noticias</a></li>
+                    <li><a href="Universidad.html">Convocatorias</a></li>
+                </ul>
+            </nav>
+
+            <nav id="pieInfo" aria-label="Informacion">
+                <h2>Informacion</h2>
+                <ul>
+                    <li><a href="Avisos.html">Avisos</a></li>
+                    <li><a href="Universidad.html">Contactos</a></li>
+                    <li><a href="Gestion.html">Gestion</a></li>
+                </ul>
+            </nav>
+
+            <div id="pieContacto">
+                <h2>Contacto</h2>
+                <address>
+                    Miahuatlan de Porfirio Diaz
+                    <br>
+                    <a href="mailto:unsis@unsis.edu.mx">unsis@unsis.edu.mx</a>
+                </address>
+            </div>
+        </div>
+
+    </footer>
 </body>
+
 </html>
