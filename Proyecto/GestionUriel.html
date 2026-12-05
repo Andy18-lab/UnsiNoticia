@@ -46,6 +46,121 @@
             </nav>
         </div>
     </header>
+
+    <section class="portadAviso">
+        <div class="portadatexto1">
+            <p class="cabecerapor">ADMINISTRACIÓN</p>
+            <h1>Panel de gestión</h1>
+            <p id="txtinformativoP">
+                Desde aquí el administrador puede publicar una noticia
+                o un aviso para la comunidad universitaria.
+            </p>
+        </div>
+    </section>
+    
+    <main class="contenedor">
+        <form id="formGestion" action="" method="post" enctype="multipart/form-data">
+            <p class="cabecerapor">NUEVA PUBLICACIÓN</p>
+            <h2>Publicar contenido</h2>
+
+            <fieldset>
+                <legend>Tipo de publicación</legend>
+                <div class="opciones">
+                    <label for="tipoNoticia">
+                        <input type="radio" id="tipoNoticia" name="tipo" value="noticia" checked> Noticia
+                    </label>
+                    <label for="tipoAviso">
+                        <input type="radio" id="tipoAviso" name="tipo" value="aviso"> Aviso
+                    </label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos generales</legend>
+
+                <label for="titulo">Título</label>
+                <input type="text" id="titulo" name="titulo" maxlength="100" placeholder="Título de la publicación" required>
+
+                <label for="categoria">Categoría</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="academico">Académico</option>
+                    <option value="cultural">Cultural</option>
+                    <option value="deportivo">Deportivo</option>
+                    <option value="institucional">Institucional</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <label for="fechaPublicacion">Fecha de publicación</label>
+                <input type="date" id="fechaPublicacion" name="fechaPublicacion" required>
+
+                <label for="contenido">Contenido</label>
+                <textarea id="contenido" name="contenido" rows="6" placeholder="Contenido" required></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Solo para noticias</legend>
+
+                <label for="resumen">Resumen corto</label>
+                <input type="text" id="resumen" name="resumen" maxlength="150" placeholder="Una o dos líneas que aparecerán en la tarjeta">
+
+                <label for="imagen">Imagen de portada</label>
+                <input type="file" id="imagen" name="imagen" accept="image/*">
+            </fieldset>
+
+            <fieldset>
+                <legend>Solo para avisos</legend>
+
+                <label for="fechaVence">Fecha de vencimiento</label>
+                <input type="date" id="fechaVence" name="fechaVence">
+
+                <label for="importante" class="casilla">
+                    <input type="checkbox" id="importante" name="importante" value="si"> Marcar como aviso importante
+                </label>
+            </fieldset>
+
+            <div class="botones">
+                <button type="submit">Publicar</button>
+                <button type="reset" class="secundario">Limpiar</button>
+            </div>
+        </form>
+    </main>
+
+    <footer>
+        <div class="contenedor" id="pieColumna">
+            <div id="pieUnsis">
+                <p><strong>UnsiNoticias</strong></p>
+                <p>Universidad de la Sierra Sur</p>
+            </div>
+
+            <nav id="pieExplora" aria-label="Explora">
+                <h2>Explorar</h2>
+                <ul>
+                    <li><a href="Noticias.html">Noticias</a></li>
+                    <li><a href="#">Eventos</a></li>
+                    <li><a href="Convocatoria.html">Convocatorias</a></li>
+                </ul>
+            </nav>
+
+            <nav id="pieInfo" aria-label="Informacion">
+                <h2>Informacion</h2>
+                <ul>
+                    <li><a href="Avisos.html">Avisos</a></li>
+                    <li><a href="Universidad.html">Contactos</a></li>
+                    <li><a href="Gestion.html">Gestion</a></li>
+                </ul>
+            </nav>
+
+            <div id="pieContacto">
+                <h2>Contacto</h2>
+                <address>
+                    Miahuatlan de Porfirio Diaz
+                    <br>
+                    <a href="mailto:unsis@unsis.edu.mx">unsis@unsis.edu.mx</a>
+                </address>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
