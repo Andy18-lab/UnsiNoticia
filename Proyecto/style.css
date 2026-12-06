@@ -10,6 +10,7 @@ body {
     color: #18241F;
     line-height: 1.6;
 }
+
 .marca-logo {
     display: flex;
     align-items: center;
@@ -23,6 +24,7 @@ body {
     object-fit: contain;
     flex-shrink: 0;
 }
+
 h1,
 h2,
 h3 {
@@ -113,10 +115,17 @@ a {
     border-radius: 30px;
     font-weight: bold;
     color: #3c4a42;
+    transition: background 0.2s, color 0.2s;
 }
 
 .partenav a:hover {
+    background: #f8e9ec;
     color: #8B1D3B;
+}
+
+.partenav a[aria-current="page"] {
+    background: #8B1D3B;
+    color: #fff;
 }
 
 .portada {
@@ -586,6 +595,7 @@ footer address {
 .enlace-calendario:hover {
     text-decoration: underline;
 }
+
 /*NOTICIAS*/
 #notis {
     display: flex;
@@ -878,11 +888,13 @@ footer address {
     .agenda-contenedor {
         flex-direction: column;
     }
-     .portadAviso {
+
+    .portadAviso {
         padding: 40px 20px;
         border-radius: 0;
     }
-     .portada {
+
+    .portada {
         flex-direction: column;
     }
 
@@ -892,21 +904,20 @@ footer address {
     }
 }
 
-@media (max-width: 700px) {
-   
-}
+@media (max-width: 700px) {}
 
 /* --- ESTILOS SECCIÓN CONVOCATORIAS (ConvocatoriaAndrea.html)--- */
 .pagina-convocatorias {
     font-family: 'Inter', sans-serif;
-    background-color: #FBF9F5; /* Fondo claro cálido */
+    background-color: #FBF9F5;
+    /* Fondo claro cálido */
     color: #1F2421;
     line-height: 1.5;
 }
 
 /* Encabezado (Hero de sección) */
 .hero-convocatorias {
-    background-color: #294b3e; 
+    background-color: #294b3e;
     color: #FFFFFF;
     padding: 65px 20px;
     position: relative;
@@ -945,7 +956,8 @@ footer address {
 
 .grid-convocatorias {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columnas en escritorio */
+    grid-template-columns: repeat(2, 1fr);
+    /* 2 columnas en escritorio */
     gap: 28px;
 }
 
@@ -955,7 +967,8 @@ footer address {
     border-radius: 14px;
     padding: 32px;
     border: 1px solid #EAE6DF;
-    border-left: 5px solid #6B1D2F; /* Borde izquierdo vino/guinda */
+    border-left: 5px solid #6B1D2F;
+    /* Borde izquierdo vino/guinda */
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
     display: flex;
     flex-direction: column;
@@ -1072,7 +1085,8 @@ footer address {
     }
 
     .grid-convocatorias {
-        grid-template-columns: 1fr; /* 1 columna en móvil */
+        grid-template-columns: 1fr;
+        /* 1 columna en móvil */
     }
 
     .tarjeta-convocatoria {
